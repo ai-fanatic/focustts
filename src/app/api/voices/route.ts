@@ -3,11 +3,11 @@
  * Fetches available voices from OpenTTS backend
  */
 
-import { NextRequest, NextResponse } from 'next/server';
+import { NextResponse } from 'next/server';
 import { openTTSAdapter } from '@/lib/opentts-adapter';
 import { logger } from '@/lib/logger';
 
-export async function GET(request: NextRequest) {
+export async function GET() {
   try {
     logger.debug('Fetching available voices');
 
